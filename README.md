@@ -1,6 +1,23 @@
-# PTB
+# Pokemon Team Optimizer
 
-Pokemon team builder and optimizer using Smogon usage data, PokeAPI data, and optional Ollama analysis.
+A project that uses large-scale battle simulations to identify optimal Pokémon team compositions.
+
+## Motivation
+
+As a fan of strategy games, I wanted to explore whether simulation and AI could be used to discover strong Pokémon teams and generate battle tactics against different opponents.
+
+## Features
+
+- Team evaluation through battle simulations
+- Team ranking and optimization
+- Strategy generation using AI
+- Scalable design for HPC execution
+
+## Future Work
+
+- Run simulations on NTNU HPC cluster
+- Increase search space
+- Improve strategy generation
 
 ## Setup
 
